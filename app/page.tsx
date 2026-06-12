@@ -622,7 +622,7 @@ Your Birthday Book 📖✨
                         "Another year has passed, and the world is infinitely richer for having you in it. Your impact echoes far beyond what you may ever know.",
                         "Dr. Fredah Banda a visionary whose mind sparkles with innovation, whose heart overflows with compassion, and whose presence transforms everything it touches into something extraordinary.",
                         "2026 is a blank canvas waiting for your magic. May this year be filled with victories that matter, connections that deepen, and moments that take your breath away.",
-                        "You don't just exist in this world—you elevate it. Your excellence is contagious, your wisdom is timeless, and your spirit is truly unforgettable. ✨",
+                        "You don't just exist in this world you elevate it. Your excellence is contagious, your wisdom is timeless, and your spirit is truly unforgettable. ✨",
                         "To another year of becoming even more of who you're meant to be. Happy Birthday, Dr. Fredah! 🎂🎉💖",
                       ].map((text, index) => (
                         <motion.p
