@@ -214,34 +214,38 @@ export default function BirthdayBook() {
 
     // Create beautiful birthday card content
     const cardContent = `
-🌟 Happy Birthday Dr. Fredah Banda! 🌟
+🌟 Happy Birthday Dr. Fredah Banda - 2026! 🌟
 
-Once upon a time, in a world filled with ordinary days, 
-there came a special moment when the stars aligned to 
-celebrate someone extraordinary...
+Dear Dr. Fredah,
 
-Dr. Fredah Banda, a woman whose brilliance shines brighter 
-than the morning sun, whose kindness touches hearts like 
-gentle rain on spring flowers, and whose smile could light 
-up the darkest of nights.
+As another year of your remarkable journey unfolds, we celebrate 
+not just your birthday, but the incredible impact you continue to make.
 
-Today, the universe celebrates YOU! May this new chapter 
-of your life be filled with adventures that make your heart 
-dance, dreams that soar beyond the clouds, and love that 
-grows deeper with each passing day.
+Your brilliance transcends boundaries—it lights up minds, inspires 
+hearts, and transforms lives. From the compassion in your leadership 
+to the wisdom in your counsel, you are a beacon of excellence in a 
+world that desperately needs more souls like yours.
 
-You are a masterpiece, a rare gem, a beautiful soul that 
-makes this world a better place simply by being in it. ✨
+This year, may you embrace new heights of achievement. May every 
+challenge become a stepping stone, every dream a destination, and 
+every moment a treasure worth savoring.
 
-Happy Birthday, Dr. Fredah! 🎂🎉💖
+Your legacy is not just what you've accomplished, but who you've 
+inspired to become better. You are a catalyst for change, a force 
+for good, and an unforgettable force of nature.
 
-With love and magical wishes,
+2026 is YOUR year to shine even brighter. The universe is ready to 
+rewad your dedication with blessings beyond measure.
+
+With infinite admiration and warmest wishes,
 Your Birthday Book 📖✨
+
+"Here's to another year of being absolutely extraordinary!" 💖
     `
 
     const link = document.createElement("a")
     link.href = "data:text/plain;charset=utf-8," + encodeURIComponent(cardContent)
-    link.download = "Dr-Fredah-Birthday-Card.txt"
+    link.download = "Dr-Fredah-Birthday-Card-2026.txt"
     link.click()
 
     setTimeout(() => setShowDownloadSuccess(false), 4000)
@@ -615,11 +619,11 @@ Your Birthday Book 📖✨
                     {/* Enhanced story content */}
                     <div className="text-lg md:text-xl text-gray-800 leading-relaxed space-y-4 font-poppins max-w-4xl mx-auto">
                       {[
-                        "Once upon a time, in a world filled with ordinary days, there came a special moment when the stars aligned to celebrate someone extraordinary...",
-                        "Dr. Fredah Banda, a woman whose brilliance shines brighter than the morning sun, whose kindness touches hearts like gentle rain on spring flowers, and whose smile could light up the darkest of nights.",
-                        "Today, the universe celebrates YOU! May this new chapter of your life be filled with adventures that make your heart dance, dreams that soar beyond the clouds, and love that grows deeper with each passing day.",
-                        "You are a masterpiece, a rare gem, a beautiful soul that makes this world a better place simply by being in it. ✨",
-                        "Happy Birthday, Dr. Fredah! 🎂🎉💖",
+                        "Another year has passed, and the world is infinitely richer for having you in it. Your impact echoes far beyond what you may ever know.",
+                        "Dr. Fredah Banda a visionary whose mind sparkles with innovation, whose heart overflows with compassion, and whose presence transforms everything it touches into something extraordinary.",
+                        "2026 is a blank canvas waiting for your magic. May this year be filled with victories that matter, connections that deepen, and moments that take your breath away.",
+                        "You don't just exist in this world—you elevate it. Your excellence is contagious, your wisdom is timeless, and your spirit is truly unforgettable. ✨",
+                        "To another year of becoming even more of who you're meant to be. Happy Birthday, Dr. Fredah! 🎂🎉💖",
                       ].map((text, index) => (
                         <motion.p
                           key={index}
